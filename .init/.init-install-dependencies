@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/tmp/kavia/workspace/code-generation/dashboard-task-management-system-1568-1582/task_management_frontend"
+}
